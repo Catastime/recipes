@@ -1,0 +1,81 @@
+{
+  "id": "selbst-gemachte-mock-duck",
+  "title": "Selbst gemachte Mock Duck",
+  "time": 850,
+  "servings": "Ergibt ca. 600 g",
+  "ingredients": [
+    "125 g gekochte Kichererbsen",
+    "150 ml Aquafaba",
+    "1 EL Hefeflocken",
+    "5 g Salz",
+    "3 EL Sojasauce",
+    "3 EL chinesischer schwarzer Essig",
+    "2 EL Rapsöl",
+    "2 EL Grafschafter Goldsaft",
+    "2 TL Zwiebelpulver",
+    "1 TL weißer Pfeffer, fein gemahlen",
+    "1 TL Knoblauchpulver",
+    "1 TL Salbei",
+    "1 TL Majoran",
+    "0,75 TL Fünf-Gewürze-Pulver",
+    "65 ml Rote-Bete-Saft",
+    "215 g Seitan-Fix",
+    "2 EL Sojasauce (für die Marinade)",
+    "0,5 EL Grafschafter Goldsaft (für die Marinade)",
+    "2 EL Rapsöl (für die Marinade)",
+    "0,5 TL Paprikapulver",
+    "0,25 TL Liquid Smoke",
+    "etwas Öl zum Anbraten"
+  ],
+  "steps": [
+    {
+      "title": "Zutaten",
+      "time": 0,
+      "icon": "<svg viewBox='0 0 64 64'><path d='M12 26h40v18a8 8 0 0 1-8 8H20a8 8 0 0 1-8-8V26z'/><path d='M8 26h48'/><path d='M16 26v-6M48 26v-6'/><path d='M24 12c2 3-2 4 0 7M32 10c2 3-2 4 0 7M40 12c2 3-2 4 0 7'/></svg>",
+      "instruction": "Für die Mock Duck:\n- 125 g gekochte Kichererbsen\n- 150 ml Aquafaba\n- 1 EL Hefeflocken\n- 5 g Salz\n- 3 EL Sojasauce\n- 3 EL chinesischer schwarzer Essig\n- 2 EL Rapsöl\n- 2 EL Grafschafter Goldsaft\n- 2 TL Zwiebelpulver\n- 1 TL weißer Pfeffer, fein gemahlen\n- 1 TL Knoblauchpulver\n- 1 TL Salbei\n- 1 TL Majoran\n- 0,75 TL Fünf-Gewürze-Pulver\n- 65 ml Rote-Bete-Saft\n- 215 g Seitan-Fix\n\nFür die Marinade:\n- 2 EL Sojasauce\n- 0,5 EL Grafschafter Goldsaft\n- 2 EL Rapsöl\n- 0,5 TL Paprikapulver\n- 0,25 TL Liquid Smoke\n\nZum Anbraten:\n- etwas Öl"
+    },
+    {
+      "title": "Flüssige Zutaten pürieren",
+      "time": 10,
+      "icon": "<svg viewBox='0 0 64 64'><path d='M20 12h24l-3 26a9 9 0 0 1-18 0z'/><path d='M24 38v10h16V38M18 48h28'/><path d='M25 20h14M24 27h16'/></svg>",
+      "instruction": "125 g gekochte Kichererbsen sehr gut abtropfen lassen und dabei 150 ml Aquafaba auffangen. Beides mit 1 EL Hefeflocken, 5 g Salz, 3 EL Sojasauce, 3 EL chinesischem schwarzem Essig, 2 EL Rapsöl, 2 EL Grafschafter Goldsaft, 2 TL Zwiebelpulver, 1 TL weißem Pfeffer, 1 TL Knoblauchpulver, 1 TL Salbei, 1 TL Majoran, 0,75 TL Fünf-Gewürze-Pulver und 65 ml Rote-Bete-Saft fein pürieren."
+    },
+    {
+      "title": "Teig zubereiten",
+      "time": 15,
+      "icon": "<svg viewBox='0 0 64 64'><circle cx='32' cy='32' r='20'/><path d='M32 12v40M12 32h40'/><path d='M20 20l24 24M44 20L20 44'/></svg>",
+      "instruction": "215 g Seitan-Fix in eine ausreichend große Schüssel geben und die pürierte Flüssigkeit dazugießen. Kurz vermengen und von Hand oder mit der Küchenmaschine 15 Minuten kräftig verkneten, bis sich sichtbare Glutenstränge bilden."
+    },
+    {
+      "title": "Seitan-Teig formen und ruhen lassen",
+      "time": 45,
+      "icon": "<svg viewBox='0 0 64 64'><path d='M14 40c0-10 8-18 18-18s18 8 18 18a4 4 0 0 1-4 4H18a4 4 0 0 1-4-4z'/><path d='M20 22c1-3-1-4 0-7M32 18c1-3-1-4 0-7M44 22c1-3-1-4 0-7'/><path d='M14 44h36'/></svg>",
+      "instruction": "Den Teig abgedeckt mindestens 30 Minuten ruhen lassen und anschließend halbieren. Die Teiglinge auf der Arbeitsfläche so flach wie möglich drücken und ähnlich wie Brotteig fest zu Laiben aufrollen. Die Seitanrollen erneut etwa 15–20 Minuten abgedeckt ruhen lassen. Eventuell zurückgebliebene Nähte mit den Fingern kräftig zusammenkneifen."
+    },
+    {
+      "title": "Seitan dämpfen",
+      "time": 45,
+      "icon": "<svg viewBox='0 0 64 64'><path d='M12 30h40v12a10 10 0 0 1-10 10H22a10 10 0 0 1-10-10V30z'/><path d='M8 30h48M20 52h24'/><path d='M24 22c-4-4 4-6 0-10M32 22c-4-4 4-6 0-10M40 22c-4-4 4-6 0-10'/></svg>",
+      "instruction": "Etwas Wasser in einem großen Topf zum Kochen bringen. Den rohen Seitan mit der schönen Seite nach unten kräftig in ein Küchensieb pressen und in den Kochtopf hängen. Bei Bedarf eine feuerfeste Schale unten in den Topf legen, damit der Seitan nicht direkt mit dem Wasser in Berührung kommt. Je nach Größe und Dicke 45–60 Minuten dämpfen. Bei leichtem Druck sollte sich der Teig etwa so fest wie der eigene Handballen anfühlen."
+    },
+    {
+      "title": "Marinieren und über Nacht ruhen lassen",
+      "time": 720,
+      "icon": "<svg viewBox='0 0 64 64'><rect x='14' y='18' width='36' height='36' rx='4'/><path d='M10 18h44M20 12h24v6M24 30h16M24 38h16'/></svg>",
+      "instruction": "Währenddessen 2 EL Sojasauce, 0,5 EL Grafschafter Goldsaft, 2 EL Rapsöl, 0,5 TL Paprikapulver und 0,25 TL Liquid Smoke verrühren. Den noch heißen Seitan nach Ende der Garzeit direkt in die Marinade legen, komplett abkühlen lassen und über Nacht im Kühlschrank ruhen lassen."
+    },
+    {
+      "title": "Mock Duck zupfen",
+      "time": 5,
+      "icon": "<svg viewBox='0 0 64 64'><path d='M18 12c8 6 4 12 10 18s2 12 8 22M30 10c8 8 2 14 8 20s4 14 10 24M42 14c6 6 2 12 6 18'/><path d='M14 50l-4 4M26 54l-4 4M48 54l4 4'/></svg>",
+      "instruction": "Die Mock Duck in etwa 3–5 cm große Stücke zupfen. Bei Bedarf den Seitan leicht mit dem Messer einritzen und an den Schnittstellen rupfen. Optional die Stücke bis zur Zubereitung erneut in die übrige Marinade legen."
+    },
+    {
+      "title": "Mock Duck anbraten",
+      "time": 10,
+      "icon": "<svg viewBox='0 0 64 64'><ellipse cx='28' cy='36' rx='20' ry='10'/><path d='M46 32h12M20 16c2 4-2 6 0 10M30 14c2 4-2 6 0 10'/></svg>",
+      "instruction": "Etwas Öl in einer heißen Pfanne erhitzen und die Stücke bei mittlerer bis hoher Hitze etwa 3–5 Minuten pro Seite goldbraun braten."
+    }
+  ],
+  "notes": "Die selbst gemachte Mock Duck lässt sich gut auf Vorrat zubereiten. Im Kühlschrank hält sie sich, auch gezupft, mindestens 5–7 Tage; eingefroren mindestens 6 Monate. Chinesischer schwarzer Reisessig hat ein sehr spezielles Aroma, kann notfalls aber durch dunklen, nicht zu sauren Balsamico ersetzt werden. Der Seitan sollte sich auch im Backofen mit Dampffunktion zubereiten lassen; dazu liegen jedoch keine eigenen Erfahrungswerte vor."
+}
